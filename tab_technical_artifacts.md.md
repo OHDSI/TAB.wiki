@@ -21,6 +21,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 - [Atlas Setup](https://github.com/OHDSI/Atlas/wiki/Atlas-Setup-Guide)
 - [Atlas WebAPI Installation](https://github.com/OHDSI/WebAPI/wiki/WebAPI-Installation-Guide)
+- [Data Quality Dashboard Overview & Installation](https://github.com/OHDSI/DataQualityDashboard)
 - [Broadsea 3.0 Installation](https://ohdsi.github.io/Broadsea/)
 - [Perseus - Getting Started](https://github.com/OHDSI/Perseus#getting-started)
 
