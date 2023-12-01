@@ -1,8 +1,8 @@
-# Technical Advisory Board Meeting Summaries
+# Technical Advisory Board Meeting Topics
 
-Welcome to the Technical Advisory Board (TAB) Meeting Summaries.
+Welcome to the Technical Advisory Board (TAB) Meeting Topics.
 
-## Meeting Summaries
+## Meeting Topics
 
 ## 2023
 
