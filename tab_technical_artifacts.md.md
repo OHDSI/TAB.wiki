@@ -40,6 +40,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 ## OHDSI Software Demonstration Websites
 
 - [Atlas](https://atlas-demo.ohdsi.org/)
+- [Data Quality Dashboard](https://data.ohdsi.org/DataQualityDashboard/)
 
 ## OHDSI Software Preview Websites
 
