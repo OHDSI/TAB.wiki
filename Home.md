@@ -20,3 +20,5 @@ The TAB is committed to:
 - **Transparency:** Keeping TAB processes and technical decisions open and accessible to everyone.
 - **Collaboration:** Working closely with the OHDSI community to foster technical innovation and excellence.
 - **Inclusivity:** Ensuring that diverse perspectives are considered and valued in OHDSI technical discussions and decisions.
+
+The current chair of the TAB is [Frank DeFalco](https://github.com/fdefalco)
